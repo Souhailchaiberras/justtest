@@ -207,5 +207,16 @@
     "lcp_ms": 28429,
     "tbt_ms": 216627,
     "cls": 0.0001
+  },
+  {
+    "timestamp": "2026-12-21T14:42:29Z",
+    "performance": 0,
+    "accessibility": 100,
+    "best_practices": 96,
+    "seo": 100,
+    "fcp_ms": 6386,
+    "lcp_ms": 0,
+    "tbt_ms": 810,
+    "cls": 0
   }
 ]
