@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-08-19T19:18:08Z",
-    "status": "up",
-    "http_code": 200,
-    "latency_ms": 102,
-    "ssl_days_left": 37
-  },
-  {
     "timestamp": "2026-08-19T20:15:48Z",
     "status": "up",
     "http_code": 200,
@@ -5038,5 +5031,12 @@
     "http_code": 200,
     "latency_ms": 76,
     "ssl_days_left": 89
+  },
+  {
+    "timestamp": "2027-01-01T11:58:33Z",
+    "status": "up",
+    "http_code": 200,
+    "latency_ms": -276,
+    "ssl_days_left": 88
   }
 ]
